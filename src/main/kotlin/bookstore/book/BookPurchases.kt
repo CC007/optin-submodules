@@ -1,7 +1,10 @@
+@file:OptIn(BookStoreSubModule::class)
+
 package bookstore.book
 
 import bookstore.book.storage.getBookByTitle
 import bookstore.book.storage.storePurchase
+import bookstore.BookStoreSubModule
 import bookstore.user.User
 
 

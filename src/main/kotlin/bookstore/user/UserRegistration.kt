@@ -1,7 +1,8 @@
-@file:OptIn(ExperimentalUuidApi::class)
+@file:OptIn(ExperimentalUuidApi::class, BookStoreSubModule::class)
 
 package bookstore.user
 
+import bookstore.BookStoreSubModule
 import bookstore.user.storage.storeUser
 import kotlin.uuid.ExperimentalUuidApi
 
