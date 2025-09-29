@@ -6,7 +6,6 @@ import bookstore.user.User
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
 
-@UserStorageSubModule
 internal data class UserEntity(
     val id: Uuid = Uuid.random(),
     val name: String,
@@ -15,6 +14,5 @@ internal data class UserEntity(
   internal fun toUser() = User(name, email)
 }
 
-@UserStorageSubModule
 internal fun User.toEntity(id: Uuid = Uuid.random()) = UserEntity(id, name, email)
 

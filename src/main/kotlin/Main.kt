@@ -1,4 +1,4 @@
-import nl.github.cc007.poc.optinmodules.book.buyBook
+import bookstore.book.buyBook
 import bookstore.user.registerUser
 
 fun main() {

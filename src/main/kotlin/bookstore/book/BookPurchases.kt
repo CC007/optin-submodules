@@ -1,10 +1,7 @@
-@file:OptIn(BookStoreSubModule::class)
+package bookstore.book
 
-package nl.github.cc007.poc.optinmodules.book
-
-import nl.github.cc007.poc.optinmodules.book.storage.getBookByTitle
-import nl.github.cc007.poc.optinmodules.book.storage.storePurchase
-import bookstore.BookStoreSubModule
+import bookstore.book.storage.getBookByTitle
+import bookstore.book.storage.storePurchase
 import bookstore.user.User
 
 
