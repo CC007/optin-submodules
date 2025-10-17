@@ -10,7 +10,10 @@ repositories {
 }
 
 dependencies {
+  implementation("org.springframework.modulith:spring-modulith-core:1.1.2")
+  implementation("org.springframework:spring-context:6.1.6")
   testImplementation(kotlin("test"))
+  testImplementation("org.springframework.modulith:spring-modulith-test:1.1.2")
 }
 
 tasks.test {
